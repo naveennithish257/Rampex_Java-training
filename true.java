@@ -1,0 +1,1 @@
+System.out.println(true ? 10 : 10.5);
