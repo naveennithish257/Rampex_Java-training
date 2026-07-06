@@ -1,6 +1,6 @@
 package day_8;
 
-public class String {
+public class ReverseString {
     public static void main(String[] args) {
         String name = "Naveen";
         int n = name.length();
