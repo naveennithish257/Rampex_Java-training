@@ -1,4 +1,4 @@
-public class Main {
+public class navee {
     public static void main(String[] args) {
         System.out.println("My first program, Naveen");
     }

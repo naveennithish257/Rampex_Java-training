@@ -1,4 +1,4 @@
-class Solution {
+class Solution3 {
     public int distinctIntegers(int n) {
         if (n == 1)
             return 1;

@@ -1,4 +1,4 @@
-class Main{
+class prime{
 public static void main(String[] arg){
 int num = 6;
 int count = 0;

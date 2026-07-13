@@ -1,4 +1,4 @@
-public class Main {
+public class cgpa{
     public static void main(String[] args) {
       char initial = 'p';
         String name = "Naveen.S";

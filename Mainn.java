@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class Main{
+class Mainn{
     public static void main(String[] arg){
         int sum = 0;
         Scanner sc = new Scanner(System.in);

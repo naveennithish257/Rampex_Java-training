@@ -1,4 +1,4 @@
-class Solution {
+class Solution12 {
     public int reverse(int x) {
         int rev = 0;
 

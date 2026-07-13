@@ -1,6 +1,5 @@
 import java.util.Scanner;
-
-class Swiggy {
+class Swiggy11 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
